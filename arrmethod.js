@@ -35,6 +35,15 @@ let result_2=marks.find((mark)=>{
      );
      console.log(result_2);
 
+
+let num = [{name:"abi",age:22,salary:251115},
+    {name:"hari",age:28,salary:25115},
+   { name:"watson",age:25,salary:251}];
+
+let ans = num.find(a=>a.name=="abi");
+console.log(ans);
+
+
 //REDUCE
 let marks_3=[10,20,30,40,50];
 let result_3=marks.reduce((sum,mark)=>{
